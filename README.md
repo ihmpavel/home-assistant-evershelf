@@ -32,6 +32,11 @@ Or add [dadaloop82/ha-evershelf](https://github.com/dadaloop82/ha-evershelf) in 
 
 The integration is maintained by EverShelf's author and gets its updates through HACS.
 
+## Changes to EverShelf
+
+The add-on adds Czech koruna (CZK, Kč) and Czechia to EverShelf's price settings. See
+[patch-czk.php](evershelf/patch-czk.php). Everything else is unmodified.
+
 ## Releases
 
 `.github/workflows/release.yml` runs daily and on changes to `evershelf/`. It:

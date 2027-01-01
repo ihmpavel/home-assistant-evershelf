@@ -25,6 +25,7 @@ docker run -d --name "$name" -p 127.0.0.1:8099:80 -v "$data:/var/www/html/data" 
 wait_up
 docker exec "$name" test -f /var/www/html/data/opened_shelf_life.json || fail "shelf-life data missing"
 
+curl -s "$base/" | grep 'value="CZK"' >/dev/null || fail "CZK currency missing"
 case $(status "$inventory") in 401|403) ;; *) fail "inventory is readable without a token" ;; esac
 first=$(token); [ -n "$first" ] || fail "no API token was created"
 [ "$(status -H "X-API-Token: $first" "$inventory")" = 200 ] || fail "inventory request failed"

@@ -9,6 +9,9 @@ ENV EVERSHELF_ENV_FILE=/var/www/html/data/.env
 # HA's storage mount hides the files EverShelf ships in data/, so keep a copy.
 RUN cp -a /var/www/html/data /opt/evershelf-seed
 
+COPY patch-czk.php /tmp/patch-czk.php
+RUN php /tmp/patch-czk.php && rm /tmp/patch-czk.php
+
 COPY run.sh /run.sh
 RUN chmod 0755 /run.sh
 

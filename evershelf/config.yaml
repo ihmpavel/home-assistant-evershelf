@@ -1,6 +1,6 @@
 name: EverShelf
 description: Pantry and fridge inventory with expiry dates and barcode scanning
-version: "2.7.2"
+version: "2.7.2.1"
 slug: evershelf
 url: https://github.com/dadaloop82/EverShelf
 image: ghcr.io/ihmpavel/evershelf-addon
