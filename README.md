@@ -12,8 +12,10 @@ its sensors, expiry calendar and shopping list to Home Assistant.
 [![Add the add-on repository](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fihmpavel%2Fhome-assistant-evershelf)
 
 Or add `https://github.com/ihmpavel/home-assistant-evershelf` in the add-on store under
-**⋮ → Repositories**. Install EverShelf, start it, enable **Show in sidebar** and pair it
-with the code from the add-on's **Log** tab.
+**⋮ → Repositories**. Install EverShelf, start it, enable **Show in sidebar** and open it.
+
+It asks for a pairing code. Find it in the add-on's **Log** tab, on the newest line
+containing `API pairing code`. See [First start](evershelf/DOCS.md#first-start).
 
 ### 2. Integration (requires [HACS](https://hacs.xyz))
 
@@ -24,7 +26,8 @@ Or add [dadaloop82/ha-evershelf](https://github.com/dadaloop82/ha-evershelf) in 
 
 1. Download it and restart Home Assistant.
 2. Go to **Settings → Devices & services → Add integration → EverShelf**.
-3. For the URL, enter `http://HOSTNAME`, using the hostname on the add-on's **Info** page.
+3. For the URL, enter `http://242a46b1-evershelf`. If that doesn't work, use the hostname on
+   the add-on's **Info** page.
 4. For the token, copy it from EverShelf's **Settings → System → Security**.
 
 The integration is maintained by EverShelf's author and gets its updates through HACS.
