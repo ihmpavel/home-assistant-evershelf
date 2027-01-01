@@ -28,7 +28,8 @@ Or add [dadaloop82/ha-evershelf](https://github.com/dadaloop82/ha-evershelf) in 
 2. Go to **Settings → Devices & services → Add integration → EverShelf**.
 3. For the URL, enter `http://242a46b1-evershelf`. If that doesn't work, use the hostname on
    the add-on's **Info** page.
-4. For the token, copy it from EverShelf's **Settings → System → Security**.
+4. For the token, open EverShelf's **Settings** and use **Copy** in the **Access token** box
+   at the top of the page. This is not the pairing code.
 
 The integration is maintained by EverShelf's author and gets its updates through HACS.
 

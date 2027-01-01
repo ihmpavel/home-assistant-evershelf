@@ -28,7 +28,8 @@ These come from a separate integration, which requires [HACS](https://hacs.xyz).
 3. Go to **Settings → Devices & services → Add integration → EverShelf**.
 4. For the URL, enter `http://242a46b1-evershelf`. If that doesn't work, use the hostname
    on the add-on's **Info** page.
-5. For the token, copy it from EverShelf's **Settings → System → Security**.
+5. For the token, open EverShelf's **Settings** and use **Copy** in the **Access token** box
+   at the top of the page. This is not the pairing code.
 
 ## Backups
 
