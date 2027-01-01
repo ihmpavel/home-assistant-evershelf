@@ -2,8 +2,32 @@
 
 Unofficial Home Assistant add-on for [EverShelf](https://github.com/dadaloop82/EverShelf).
 
-**Install:** add this repository's URL in the add-on store under **⋮ → Repositories**,
-then install EverShelf. See [the docs](evershelf/DOCS.md).
+## Install
+
+There are two parts. The add-on runs EverShelf. The integration is optional and adds
+its sensors, expiry calendar and shopping list to Home Assistant.
+
+### 1. Add-on
+
+[![Add the add-on repository](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fihmpavel%2Fhome-assistant-evershelf)
+
+Or add `https://github.com/ihmpavel/home-assistant-evershelf` in the add-on store under
+**⋮ → Repositories**. Install EverShelf, start it, enable **Show in sidebar** and pair it
+with the code from the add-on's **Log** tab.
+
+### 2. Integration (requires [HACS](https://hacs.xyz))
+
+[![Open the integration in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=dadaloop82&repository=ha-evershelf&category=integration)
+
+Or add [dadaloop82/ha-evershelf](https://github.com/dadaloop82/ha-evershelf) in HACS under
+**⋮ → Custom repositories**, type **Integration**.
+
+1. Download it and restart Home Assistant.
+2. Go to **Settings → Devices & services → Add integration → EverShelf**.
+3. For the URL, enter `http://HOSTNAME`, using the hostname on the add-on's **Info** page.
+4. For the token, copy it from EverShelf's **Settings → System → Security**.
+
+The integration is maintained by EverShelf's author and gets its updates through HACS.
 
 ## Releases
 
