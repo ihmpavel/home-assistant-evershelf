@@ -1,0 +1,25 @@
+name: EverShelf
+description: Pantry and fridge inventory with expiry dates and barcode scanning
+version: "2.7.2"
+slug: evershelf
+url: https://github.com/dadaloop82/EverShelf
+image: ghcr.io/ihmpavel/evershelf-addon
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+# Stop the add-on during backups so the SQLite database is copied safely.
+backup: cold
+ingress: true
+ingress_port: 80
+panel_icon: mdi:fridge-outline
+panel_title: EverShelf
+ports:
+  80/tcp: null
+ports_description:
+  80/tcp: Direct access (not needed for the sidebar)
+map:
+  - type: data
+    read_only: false
+    path: /var/www/html/data
