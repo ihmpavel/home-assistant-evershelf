@@ -35,8 +35,7 @@ The integration is maintained by EverShelf's author and gets its updates through
 
 ## Changes to EverShelf
 
-The add-on adds Czech koruna (CZK, Kč) and Czechia to EverShelf's price settings. See
-[patch-czk.php](evershelf/patch-czk.php). Everything else is unmodified.
+EverShelf itself is unmodified.
 
 ## Releases
 
